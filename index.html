@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Partido</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>El Clásico</h1>
+</header>
+
+<main>
+  <section id="marcador">
+    <div class="equipos">
+
+      <div class="equipo">
+        <h3>FCB</h3>
+        <p id="scoreA">0</p>
+        <button id="btnA">Añadir punto</button>
+      </div>
+
+      <div class="equipo">
+        <h3>RMD</h3>
+        <p id="scoreB">0</p>
+        <button id="btnB">Añadir punto</button>
+      </div>
+
+    </div>
+
+    <button id="btnReset">Reiniciar marcador</button>
+
+    <p id="message" aria-live="polite"></p>
+  </section>
+
+  <section id="jugadores">
+    <h2>Lista de Jugadores</h2>
+
+    <form id="playerForm">
+      <label for="playerName" id="jugador">jugador</label>
+      <input type="text" id="playerName">
+      <button type="submit">Añadir</button>
+    </form>
+
+    <p id="playerMessage" aria-live="polite"></p>
+
+    <ul id="playerList"></ul>
+  </section>
+
+</main>
+
+<footer>
+  <p>RA3</p>
+</footer>
+
+<script src="script/srcitp.js"></script>
+</body>
+</html>

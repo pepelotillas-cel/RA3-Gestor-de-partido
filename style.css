@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-image: url(imegenes/imagenes.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+
+header, footer {
+  background-color: rgb(51, 41, 141);
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 15px;
+}
+
+main {
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+section {
+  background-color: rgb(255, 255, 255);
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 8px;
+}
+
+.equipos {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+
+.equipo {
+  text-align: center;
+}
+
+.equipo p {
+  font-size: 40px;
+  margin: 10px 0;
+}
+
+button {
+  padding: 10px 15px;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+#btnReset {
+  display: block;
+  margin: 10px auto;
+}
+
+form {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+input {
+  padding: 8px;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  background-color: #eee;
+  margin-bottom: 5px;
+  border-radius: 4px;
+}
+
+#message,
+#playerMessage {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+h2{
+    color: rgb(75, 75, 75);
+}
+
+h3{
+    color:rgb(75, 75, 75);
+}
+
+#scoreB {
+    color: rgb(75, 75, 75);
+}
+
+#scoreA {
+    color: rgb(75, 75, 75);
+}
+
+#jugador {
+    color: rgb(75, 75, 75);
+}
+
+h1 {
+    background-color:rgb(51, 41, 141);
+}
